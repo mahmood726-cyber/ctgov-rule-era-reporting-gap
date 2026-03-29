@@ -1,0 +1,57 @@
+{
+  "title": "CT.gov Rule-Era Reporting Gap",
+  "slug": "ctgov-rule-era-reporting-gap",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-29",
+  "path": "C:\\Projects\\ctgov-rule-era-reporting-gap",
+  "type": "methods",
+  "primary_estimand": "2-year no-results rate across completion eras anchored to major U.S. reporting rules",
+  "summary": "A standalone E156 project comparing older CT.gov completion cohorts across pre-FDAAA, FDAAA, and later policy eras.",
+  "body": "Did ClinicalTrials.gov completion cohorts become more transparent after FDAAA 801 and the Final Rule? We analysed 249,507 older closed interventional studies from the March 29, 2026 full-registry snapshot and grouped them into four completion eras anchored to reporting-rule landmarks. For each era we estimated two-year no-results rates, ghost-protocol rates, no-publication rates, and the share with both results and publication visible. The FDAAA 801 era from 2008 to 2016 showed a 67.1 percent no-results rate, whereas the recent eligible era from 2021 to 2024 rose to 77.0 percent. Ghost protocols likewise increased from 39.6 percent in the FDAAA 801 era to 46.7 percent in the recent eligible era, while full visibility fell to 10.8 percent. Later eligible cohorts therefore do not look cleaner on these registry-visible measures even after each included study had at least two years to report. These policy-era comparisons are descriptive and do not adjudicate applicable-clinical-trial status or legal compliance within this registry frame.",
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "Did ClinicalTrials.gov completion cohorts become more transparent after FDAAA 801 and the Final Rule?"
+    },
+    {
+      "role": "Dataset",
+      "text": "We analysed 249,507 older closed interventional studies from the March 29, 2026 full-registry snapshot and grouped them into four completion eras anchored to reporting-rule landmarks."
+    },
+    {
+      "role": "Method",
+      "text": "For each era we estimated two-year no-results rates, ghost-protocol rates, no-publication rates, and the share with both results and publication visible."
+    },
+    {
+      "role": "Primary result",
+      "text": "The FDAAA 801 era from 2008 to 2016 showed a 67.1 percent no-results rate, whereas the recent eligible era from 2021 to 2024 rose to 77.0 percent."
+    },
+    {
+      "role": "Secondary result",
+      "text": "Ghost protocols likewise increased from 39.6 percent in the FDAAA 801 era to 46.7 percent in the recent eligible era, while full visibility fell to 10.8 percent."
+    },
+    {
+      "role": "Interpretation",
+      "text": "Later eligible cohorts therefore do not look cleaner on these registry-visible measures even after each included study had at least two years to report."
+    },
+    {
+      "role": "Boundary",
+      "text": "These policy-era comparisons are descriptive and do not adjudicate applicable-clinical-trial status or legal compliance within this registry frame."
+    }
+  ],
+  "notes": {
+    "app": "CT.gov Rule-Era Reporting Gap dashboard",
+    "data": "249,507 eligible older closed interventional studies grouped into four completion eras",
+    "code": "https://github.com/mahmood726-cyber/ctgov-rule-era-reporting-gap",
+    "doi": "",
+    "version": "1.0.0",
+    "date": "2026-03-29",
+    "validation": "FULL REGISTRY RUN"
+  },
+  "affiliation": "Tahir Heart Institute",
+  "email": "author@example.com",
+  "references": [
+    "ClinicalTrials.gov API v2. National Library of Medicine. Accessed March 29, 2026.",
+    "Food and Drug Administration Amendments Act of 2007, Pub L No. 110-85.",
+    "42 CFR Part 11. Clinical Trials Registration and Results Information Submission. Final Rule. September 21, 2016."
+  ]
+}
